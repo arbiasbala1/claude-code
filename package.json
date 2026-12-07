@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-automation-toolkit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "verify": "node .claude/scripts/verify-work.mjs",
+    "audit:dependencies": "node scripts/daily-dependency-audit.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

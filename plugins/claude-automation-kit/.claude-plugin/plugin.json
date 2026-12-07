@@ -1,0 +1,8 @@
+{
+  "name": "claude-automation-kit",
+  "version": "1.0.0",
+  "description": "Verification, guarded git workflows, and autonomous-session instructions.",
+  "author": {
+    "name": "Claude Code Automation Toolkit"
+  }
+}
