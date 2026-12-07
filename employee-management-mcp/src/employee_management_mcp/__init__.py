@@ -1,0 +1,1 @@
+"""Employee Management MCP server."""

@@ -1,0 +1,22 @@
+[project]
+name = "employee-management-mcp"
+version = "0.1.0"
+description = "Example MCP server for employee management"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.2,<2",
+]
+
+[project.scripts]
+employee-management-mcp = "employee_management_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/employee_management_mcp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["test"]
