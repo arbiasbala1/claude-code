@@ -7,6 +7,7 @@ from employee_management_mcp.employees import (
     EmployeeValidationError,
     EmployeeStore,
 )
+from employee_management_mcp.mcp_demo import get_department_headcounts
 
 
 @pytest.fixture()
@@ -48,3 +49,10 @@ def test_create_employee_rejects_duplicate_email(store: EmployeeStore) -> None:
 
     with pytest.raises(EmployeeValidationError, match="email already exists"):
         store.create_employee("Other Ana", "Finance", "Analyst", "ana@example.com")
+
+
+def test_training_mcp_tool_returns_synthetic_department_headcounts() -> None:
+    assert get_department_headcounts() == {
+        "Engineering": 3,
+        "Finance": 1,
+    }

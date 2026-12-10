@@ -4,11 +4,14 @@ version = "0.1.0"
 description = "Example MCP server for employee management"
 requires-python = ">=3.10"
 dependencies = [
+  "anthropic>=0.80,<1",
   "mcp>=1.2,<2",
 ]
 
 [project.scripts]
 employee-management-mcp = "employee_management_mcp.server:main"
+employee-management-one-tool-mcp = "employee_management_mcp.mcp_demo:main"
+employee-management-api-demo = "employee_management_mcp.claude_api:main"
 
 [build-system]
 requires = ["hatchling"]
