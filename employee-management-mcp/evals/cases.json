@@ -1,0 +1,97 @@
+{
+  "minimum_pass_rate": 0.75,
+  "cases": [
+    {
+      "name": "single department",
+      "role_counts": {
+        "Engineering": {"Developer": 2, "Designer": 1}
+      },
+      "expected_headcounts": {"Engineering": 3}
+    },
+    {
+      "name": "multiple departments",
+      "role_counts": {
+        "Engineering": {"Developer": 2},
+        "Finance": {"Analyst": 1, "Accountant": 2}
+      },
+      "expected_headcounts": {"Engineering": 2, "Finance": 3}
+    },
+    {
+      "name": "uneven role counts",
+      "role_counts": {
+        "Support": {"Specialist": 4, "Lead": 1},
+        "Research": {"Scientist": 2}
+      },
+      "expected_headcounts": {"Support": 5, "Research": 2}
+    },
+    {
+      "name": "single person team",
+      "role_counts": {"Operations": {"Coordinator": 1}},
+      "expected_headcounts": {"Operations": 1}
+    },
+    {
+      "name": "empty department set",
+      "role_counts": {},
+      "expected_headcounts": {}
+    },
+    {
+      "name": "three departments",
+      "role_counts": {
+        "Engineering": {"Developer": 3, "Tester": 2},
+        "Finance": {"Analyst": 2},
+        "People": {"Recruiter": 1, "Coordinator": 1}
+      },
+      "expected_headcounts": {
+        "Engineering": 5,
+        "Finance": 2,
+        "People": 2
+      }
+    },
+    {
+      "name": "large role count",
+      "role_counts": {"Data": {"Engineer": 12, "Analyst": 8}},
+      "expected_headcounts": {"Data": 20}
+    },
+    {
+      "name": "same role across departments",
+      "role_counts": {
+        "Engineering": {"Analyst": 2},
+        "Finance": {"Analyst": 3}
+      },
+      "expected_headcounts": {"Engineering": 2, "Finance": 3}
+    },
+    {
+      "name": "many roles in one department",
+      "role_counts": {
+        "Product": {
+          "Designer": 2,
+          "Manager": 1,
+          "Researcher": 3,
+          "Writer": 1
+        }
+      },
+      "expected_headcounts": {"Product": 7}
+    },
+    {
+      "name": "zero-count role",
+      "role_counts": {
+        "Security": {"Engineer": 2, "Open role": 0},
+        "Legal": {"Counsel": 1}
+      },
+      "expected_headcounts": {"Security": 2, "Legal": 1}
+    },
+    {
+      "name": "distinct small teams",
+      "role_counts": {
+        "Design": {"Designer": 2},
+        "Marketing": {"Strategist": 1},
+        "Sales": {"Representative": 3}
+      },
+      "expected_headcounts": {
+        "Design": 2,
+        "Marketing": 1,
+        "Sales": 3
+      }
+    }
+  ]
+}

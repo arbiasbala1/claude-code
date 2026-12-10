@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "employee-training-demo": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoLogo",
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${CLAUDE_PROJECT_DIR:-.}/scripts/run-employee-training-mcp.ps1"
+      ]
+    }
+  }
+}
