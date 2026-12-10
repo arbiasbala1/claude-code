@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "employee-training-demo": {
+      "command": "python",
+      "args": [
+        "-m",
+        "employee_management_mcp.mcp_demo"
+      ]
+    }
+  }
+}

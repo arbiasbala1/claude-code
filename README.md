@@ -74,3 +74,17 @@ marketplace. It includes:
 - `skills/verify-work/`
 - `commands/goal.md`
 - guard hooks
+
+## Claude Academy course examples
+
+This repository already demonstrates Claude Code project workflows, an MCP server, and an
+agent skill. Small examples for the topics not previously covered are included as follows:
+
+| Course topic | Example |
+|---|---|
+| Claude Code 101 and Claude Code in Action | This repository's instructions, hooks, verification workflow, and plugin |
+| Model Context Protocol | [`employee-management-mcp/`](./employee-management-mcp/): full tools/resources/prompts example and a one-tool Inspector/Claude Code demo |
+| Agent Skills | `.claude/skills/verify-work/` and the installable plugin skill |
+| Subagents | `.claude/agents/employee-mcp-reviewer.md`: bounded, read-only MCP review agent |
+| Claude API | `employee-management-mcp/src/employee_management_mcp/claude_api.py`: Messages API call over synthetic data |
+| Evals | `employee-management-mcp/evals/`: synthetic cases, exact-field grader, and pass threshold |
